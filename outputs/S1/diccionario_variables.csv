@@ -1,0 +1,37 @@
+Variable,Tipo,Momento en que se conoce
+Admission grade,Cuantitativa continua,Matrícula
+Previous qualification (grade),Cuantitativa continua,Matrícula
+Curricular units 1st sem (grade),Cuantitativa continua,Cierre 1.er semestre
+Curricular units 2nd sem (grade),Cuantitativa continua,Cierre 2.º semestre
+Unemployment rate,Cuantitativa continua,Contexto macroeconómico
+Inflation rate,Cuantitativa continua,Contexto macroeconómico
+GDP,Cuantitativa continua,Contexto macroeconómico
+Age at enrollment,Cuantitativa discreta,Matrícula
+Curricular units 1st sem (credited),Cuantitativa discreta,Cierre 1.er semestre
+Curricular units 1st sem (enrolled),Cuantitativa discreta,Cierre 1.er semestre
+Curricular units 1st sem (evaluations),Cuantitativa discreta,Cierre 1.er semestre
+Curricular units 1st sem (approved),Cuantitativa discreta,Cierre 1.er semestre
+Curricular units 1st sem (without evaluations),Cuantitativa discreta,Cierre 1.er semestre
+Curricular units 2nd sem (credited),Cuantitativa discreta,Cierre 2.º semestre
+Curricular units 2nd sem (enrolled),Cuantitativa discreta,Cierre 2.º semestre
+Curricular units 2nd sem (evaluations),Cuantitativa discreta,Cierre 2.º semestre
+Curricular units 2nd sem (approved),Cuantitativa discreta,Cierre 2.º semestre
+Curricular units 2nd sem (without evaluations),Cuantitativa discreta,Cierre 2.º semestre
+Daytime/evening attendance,Cualitativa binaria,Matrícula
+Displaced,Cualitativa binaria,Matrícula
+Educational special needs,Cualitativa binaria,Matrícula
+Debtor,Cualitativa binaria,Estado administrativo (fecha no registrada)
+Tuition fees up to date,Cualitativa binaria,Estado administrativo (fecha no registrada)
+Gender,Cualitativa binaria,Matrícula
+Scholarship holder,Cualitativa binaria,Matrícula
+International,Cualitativa binaria,Matrícula
+Application order,Cualitativa ordinal,Matrícula
+Marital status,Cualitativa nominal (código),Matrícula
+Application mode,Cualitativa nominal (código),Matrícula
+Course,Cualitativa nominal (código),Matrícula
+Previous qualification,Cualitativa nominal (código),Matrícula
+Nacionality,Cualitativa nominal (código),Matrícula
+Mother's qualification,Cualitativa nominal (código),Matrícula
+Father's qualification,Cualitativa nominal (código),Matrícula
+Mother's occupation,Cualitativa nominal (código),Matrícula
+Father's occupation,Cualitativa nominal (código),Matrícula

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+
+# macOS
+.DS_Store
+._*
+
+# Editores
+.vscode/
+.idea/
+
+# Comprimidos y temporales
+*.rar
+*.zip
+*.tmp
+
+# NOTA: data/ SÍ se versiona.
+# El dataset pesa ~500 KB y la partición guardada debe ser idéntica
+# para todo el equipo.
