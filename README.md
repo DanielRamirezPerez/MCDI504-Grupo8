@@ -25,6 +25,13 @@ o titulado, para priorizar tutorías y apoyo.
 - **Variables excluidas por fuga de información:** `Tuition fees up to date` y `Debtor`.
 - **Partición:** 70/30 estratificada, semilla 42, guardada por estudiante en `data/processed/particion_s1.csv`.
 
+## Fase 2 · Regresión (Formativa 2)
+
+- **Variable objetivo continua:** nota promedio del 2.º semestre (0-20), predicha con información disponible al cierre del 1.er semestre.
+- **Población:** 2.828 estudiantes (se excluyen 650 con nota 0 = sin unidades aprobadas, todos desertores). Misma partición de la Fase 1.
+- **Modelos:** regresión lineal simple, árbol de decisión y red neuronal (MLP), más un modelo ingenuo de referencia y validación cruzada de 5 pliegues.
+- **Resultado en prueba (RMSE / R²):** lineal 1,152 / 0,245 · árbol 0,963 / 0,472 · red 0,960 / 0,475. Se elige el árbol como referencia (mismo desempeño, más interpretable).
+
 ## Estructura del repositorio
 
 ```
@@ -34,14 +41,18 @@ MCDI504-Grupo8/
 ├── .gitignore
 ├── data/
 │   ├── raw/data.csv                    # archivo original UCI, sin modificar (MD5 ee29c9ee9ea60654b5bb0a161c0a473d)
-│   └── processed/particion_s1.csv      # entrenamiento / prueba por estudiante (fila original)
+│   └── processed/
+│       ├── particion_s1.csv            # entrenamiento / prueba por estudiante (índice base 0 del archivo original)
+│       └── poblacion_s2.csv            # población de regresión de la Fase 2
 ├── notebooks/
-│   └── F1_Definicion.ipynb             # Fase 1 · Sumativa 1
+│   ├── F1_Definicion.ipynb             # Fase 1 · Sumativa 1
+│   └── F2_Regresion.ipynb              # Fase 2 · Formativa 2
 ├── outputs/
-│   └── S1/                             # tablas exportadas por el notebook (anexos del informe)
+│   ├── S1/                             # tablas de la Fase 1
+│   └── S2/                             # métricas, ficha técnica y tablas de la Fase 2
 └── docs/
-    ├── figuras/S1/                     # figuras 1 a 5 del informe
-    └── informe/S1/                     # MCDI504_S1_1_GRUPO8 (.docx y .pdf)
+    ├── figuras/S1/ y S2/               # figuras de cada informe
+    └── informe/S1/ y S2/               # MCDI504_S1_1_GRUPO8 y MCDI504_S2_1_GRUPO8
 ```
 
 ## Cómo reproducir
@@ -51,6 +62,7 @@ git clone https://github.com/DanielRamirezPerez/MCDI504-Grupo8.git
 cd MCDI504-Grupo8
 pip install -r requirements.txt
 jupyter lab notebooks/F1_Definicion.ipynb     # Kernel > Restart & Run All
+jupyter lab notebooks/F2_Regresion.ipynb      # requiere data/processed/particion_s1.csv
 ```
 
 El notebook usa rutas relativas a la raíz del repositorio y regenera las figuras de `docs/figuras/S1/`, las tablas de
