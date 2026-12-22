@@ -1,0 +1,4 @@
+modelo,clase_sklearn,variables,hiperparametros
+M1 · Regresión lineal simple,LinearRegression,1 (nota 1.er semestre),Sin hiperparámetros (mínimos cuadrados)
+M2 · Árbol de decisión,DecisionTreeRegressor,28 (92 tras one-hot),"max_depth=5, min_samples_leaf=20, random_state=42"
+M3 · Red neuronal (MLP),MLPRegressor + StandardScaler,28 (92 tras one-hot),"hidden_layer_sizes=(64, 32), activation=relu, solver=adam, alpha=0.001, learning_rate_init=0.001, max_iter=1000, early_stopping=True, validation_fraction=0.15, n_iter_no_change=20, random_state=42"

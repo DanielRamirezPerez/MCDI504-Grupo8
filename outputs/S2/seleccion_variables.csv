@@ -1,0 +1,38 @@
+variable,tratamiento,rol
+Marital status,Nominal (one-hot),Predictora
+Application mode,Nominal (one-hot),Predictora
+Course,Nominal (one-hot),Predictora
+Previous qualification,Nominal (one-hot),Predictora
+Nacionality,Nominal (one-hot),Predictora
+Mother's qualification,Nominal (one-hot),Predictora
+Father's qualification,Nominal (one-hot),Predictora
+Mother's occupation,Nominal (one-hot),Predictora
+Father's occupation,Nominal (one-hot),Predictora
+Daytime/evening attendance,Binaria,Predictora
+Displaced,Binaria,Predictora
+Educational special needs,Binaria,Predictora
+Gender,Binaria,Predictora
+Scholarship holder,Binaria,Predictora
+International,Binaria,Predictora
+Application order,Numérica (estandarizada),Predictora
+Previous qualification (grade),Numérica (estandarizada),Predictora
+Admission grade,Numérica (estandarizada),Predictora
+Age at enrollment,Numérica (estandarizada),Predictora
+Curricular units 1st sem (credited),Numérica (estandarizada),Predictora
+Curricular units 1st sem (enrolled),Numérica (estandarizada),Predictora
+Curricular units 1st sem (evaluations),Numérica (estandarizada),Predictora
+Curricular units 1st sem (approved),Numérica (estandarizada),Predictora
+Curricular units 1st sem (grade),Numérica (estandarizada),Predictora
+Curricular units 1st sem (without evaluations),Numérica (estandarizada),Predictora
+Unemployment rate,Numérica (estandarizada),Predictora
+Inflation rate,Numérica (estandarizada),Predictora
+GDP,Numérica (estandarizada),Predictora
+Curricular units 2nd sem (credited),—,Excluida
+Curricular units 2nd sem (enrolled),—,Excluida
+Curricular units 2nd sem (evaluations),—,Excluida
+Curricular units 2nd sem (approved),—,Excluida
+Curricular units 2nd sem (grade),—,Objetivo
+Curricular units 2nd sem (without evaluations),—,Excluida
+Target,—,Excluida
+Tuition fees up to date,—,Excluida
+Debtor,—,Excluida

@@ -1,0 +1,5 @@
+modelo,MSE,RMSE,R2,MAE,RMSE_entrenamiento,R2_entrenamiento
+M0 · Promedio (referencia),1.7561,1.3252,-0.0,1.0563,1.3982,0.0
+M1 · Regresión lineal simple,1.3262,1.1516,0.2448,0.8379,1.1297,0.3472
+M2 · Árbol de decisión,0.9266,0.9626,0.4724,0.7342,0.9125,0.574
+M3 · Red neuronal (MLP),0.9223,0.9604,0.4748,0.7332,0.7981,0.6742

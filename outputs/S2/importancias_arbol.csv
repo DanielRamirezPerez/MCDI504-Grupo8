@@ -1,0 +1,93 @@
+,importancia
+Curricular units 1st sem (grade),0.8906
+Curricular units 1st sem (approved),0.0446
+Curricular units 1st sem (evaluations),0.0272
+Curricular units 1st sem (enrolled),0.0116
+Course_9500,0.0093
+Age at enrollment,0.0055
+Previous qualification (grade),0.0046
+Admission grade,0.0045
+Scholarship holder,0.002
+Father's occupation_2,0.0
+Father's occupation_1,0.0
+Father's occupation_0,0.0
+Mother's occupation_infrequent_sklearn,0.0
+Mother's occupation_9,0.0
+Mother's occupation_7,0.0
+Marital status_1,0.0
+Mother's occupation_6,0.0
+Father's occupation_4,0.0
+Mother's occupation_5,0.0
+Mother's occupation_4,0.0
+Mother's occupation_3,0.0
+Mother's occupation_2,0.0
+Mother's occupation_1,0.0
+Mother's occupation_0,0.0
+Father's qualification_infrequent_sklearn,0.0
+Father's qualification_38,0.0
+Father's occupation_3,0.0
+Father's occupation_9,0.0
+Father's occupation_5,0.0
+Father's occupation_6,0.0
+Gender,0.0
+Educational special needs,0.0
+Displaced,0.0
+Daytime/evening attendance,0.0
+GDP,0.0
+Inflation rate,0.0
+Unemployment rate,0.0
+Curricular units 1st sem (without evaluations),0.0
+Curricular units 1st sem (credited),0.0
+Application order,0.0
+Father's occupation_infrequent_sklearn,0.0
+Father's occupation_10,0.0
+Father's qualification_34,0.0
+Father's occupation_8,0.0
+Father's occupation_7,0.0
+Father's qualification_37,0.0
+Father's qualification_19,0.0
+Marital status_2,0.0
+Course_9556,0.0
+Course_9238,0.0
+Course_9147,0.0
+Course_9130,0.0
+Course_9119,0.0
+Course_9085,0.0
+Course_9070,0.0
+Course_9003,0.0
+Course_8014,0.0
+Application mode_infrequent_sklearn,0.0
+Application mode_44,0.0
+Application mode_43,0.0
+Application mode_42,0.0
+Application mode_39,0.0
+Application mode_18,0.0
+Application mode_17,0.0
+Application mode_7,0.0
+Application mode_1,0.0
+Marital status_infrequent_sklearn,0.0
+Marital status_4,0.0
+Course_9254,0.0
+Course_9670,0.0
+Father's qualification_3,0.0
+Course_9773,0.0
+Father's qualification_1,0.0
+Mother's qualification_infrequent_sklearn,0.0
+Mother's qualification_38,0.0
+Mother's qualification_37,0.0
+Mother's qualification_34,0.0
+Mother's qualification_19,0.0
+Mother's qualification_3,0.0
+Mother's qualification_2,0.0
+Mother's qualification_1,0.0
+Nacionality_infrequent_sklearn,0.0
+Nacionality_1,0.0
+Previous qualification_infrequent_sklearn,0.0
+Previous qualification_39,0.0
+Previous qualification_19,0.0
+Previous qualification_3,0.0
+Previous qualification_1,0.0
+Course_infrequent_sklearn,0.0
+Course_9991,0.0
+Course_9853,0.0
+International,0.0
